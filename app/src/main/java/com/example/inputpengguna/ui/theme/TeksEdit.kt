@@ -31,7 +31,6 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 
-private val Unit.dimen: Int
 
 @Composable
 fun FormatDataDiri(modifier: Modifier){
