@@ -71,6 +71,7 @@ fun FormatDataDiri(modifier: Modifier){
                         onClick = {
                             textJK = item
                         })
+                    Text(text = item)
                 }
             }
         }
