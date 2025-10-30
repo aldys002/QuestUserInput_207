@@ -1,5 +1,7 @@
 package com.example.inputpengguna.ui.theme
 
+import android.R
+import android.icu.text.ListFormatter
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -18,4 +20,6 @@ fun FormatDataDiri(modifier: Modifier){
     var nama by remember { mutableStateOf(value = "") }
     var alamat by remember { mutableStateOf(value = "") }
     var jenis by remember { mutableStateOf(value = "") }
+
+    val gender: List<String> = listOf("Laki-laki", "Perempuan")
 }
