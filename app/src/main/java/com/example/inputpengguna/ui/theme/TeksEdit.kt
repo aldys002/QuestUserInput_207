@@ -27,7 +27,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalFontLoader
 import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -87,7 +86,7 @@ fun FormatDataDiri(modifier: Modifier){
 
         HorizontalDivider(
             modifier = Modifier.padding(
-                bottom = dimensionResource(id = R),
+                bottom = dimensionResource(id = R.dimen.padding_medium),
                 top = dimensionResource(id = R.dimen.padding_medium)
                 ),
             thickness = dimensionResource(id = R.dimen.divider_tipis),
@@ -107,7 +106,7 @@ fun FormatDataDiri(modifier: Modifier){
 
         HorizontalDivider(
             modifier = Modifier.padding(
-                bottom = dimensionResource(id = ),
+                bottom = dimensionResource(id = R.dimen.padding_medium ),
                 top = dimensionResource(id = R.dimen.padding_medium)
             ),
             thickness = dimensionResource(R.dimen.divider_tipis),
